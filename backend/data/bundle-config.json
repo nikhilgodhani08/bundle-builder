@@ -1,0 +1,226 @@
+{
+  "currency": "USD",
+  "catalog": [
+    {
+      "id": "wyze-cam-v4",
+      "name": "Wyze Cam v4",
+      "description": "The clearest Wyze Cam ever made.",
+      "learnMoreUrl": "https://support.wyze.com/hc/en-us/articles/23746292976923-About-Wyze-Cam-v4",
+      "image": "/stage-1/camera.png",
+      "step": "cameras",
+      "group": "Cameras",
+      "kind": "hardware",
+      "price": {
+        "currentCents": 2798,
+        "originalCents": 3598,
+        "period": "once"
+      },
+      "variants": [
+        {
+          "id": "white",
+          "label": "White",
+          "swatch": "/stage-1/white.png"
+        },
+        {
+          "id": "grey",
+          "label": "Grey",
+          "swatch": "/stage-1/grey.png"
+        },
+        {
+          "id": "black",
+          "label": "Black",
+          "swatch": "/stage-1/black.png"
+        }
+      ],
+      "badge": "Save 22%"
+    },
+    {
+      "id": "wyze-cam-pan-v3",
+      "name": "Wyze Cam Pan v3",
+      "description": "360° pan and 180° tilt security camera.",
+      "learnMoreUrl": "https://support.wyze.com/hc/en-us/articles/11759339265179-About-Wyze-Cam-Pan-v3",
+      "image": "/stage-2/pan.png",
+      "step": "cameras",
+      "group": "Cameras",
+      "kind": "hardware",
+      "price": {
+        "currentCents": 2399,
+        "originalCents": 2899,
+        "period": "once"
+      },
+      "variants": [
+        {
+          "id": "white",
+          "label": "White",
+          "swatch": "/stage-2/pan-white.png"
+        },
+        {
+          "id": "black",
+          "label": "Black",
+          "swatch": "/stage-2/pan-black.png"
+        }
+      ],
+      "badge": "Save 17%"
+    },
+    {
+      "id": "wyze-cam-floodlight-v2",
+      "name": "Wyze Cam Floodlight v2",
+      "description": "2K floodlight camera with a 160° wide-angle view for your garage.",
+      "learnMoreUrl": "https://support.wyze.com/hc/en-us/articles/21770958182683-About-Wyze-Cam-Floodlight-v2",
+      "image": "/stage-2/floodlight.png",
+      "step": "cameras",
+      "group": "Cameras",
+      "kind": "hardware",
+      "price": {
+        "currentCents": 6998,
+        "originalCents": 8998,
+        "period": "once"
+      },
+      "variants": [
+        {
+          "id": "white",
+          "label": "White",
+          "swatch": "/stage-2/flood-white.png"
+        },
+        {
+          "id": "black",
+          "label": "Black",
+          "swatch": "/stage-2/flood-black.png"
+        }
+      ],
+      "badge": "Save 22%"
+    },
+    {
+      "id": "wyze-duo-cam-doorbell",
+      "name": "Wyze Duo Cam Doorbell",
+      "description": "Two cameras. Two views. Double the porch protection.",
+      "learnMoreUrl": "https://support.wyze.com/hc/en-us/articles/30060320846363-Introducing-Wyze-Duo-Cam-Doorbell",
+      "image": "/stage-2/doorbell.png",
+      "step": "cameras",
+      "group": "Cameras",
+      "kind": "hardware",
+      "price": {
+        "currentCents": 6998,
+        "period": "once"
+      }
+    },
+    {
+      "id": "wyze-battery-cam-pro",
+      "name": "Wyze Battery Cam Pro",
+      "description": "Protect anywhere. See everything in 2.5K HDR. No power outlet or electrician needed.",
+      "learnMoreUrl": "https://support.wyze.com/hc/en-us/articles/17492415349915-About-Wyze-Battery-Cam-Pro",
+      "image": "/stage-2/battery.png",
+      "step": "cameras",
+      "group": "Cameras",
+      "kind": "hardware",
+      "price": {
+        "currentCents": 8998,
+        "period": "once"
+      },
+      "variants": [
+        {
+          "id": "white",
+          "label": "White",
+          "swatch": "/stage-2/battery-white.png"
+        },
+        {
+          "id": "black",
+          "label": "Black",
+          "swatch": "/stage-2/battery-black.png"
+        }
+      ]
+    },
+    {
+      "id": "wyze-sense-motion-sensor",
+      "name": "Wyze Sense Motion Sensor",
+      "description": "Motion sensor",
+      "image": "/stage-2/motion.png",
+      "step": "sensors",
+      "group": "Sensors",
+      "kind": "hardware",
+      "price": {
+        "currentCents": 2999,
+        "period": "once"
+      }
+    },
+    {
+      "id": "wyze-sense-hub",
+      "selectionMode": "required-single",
+      "name": "Wyze Sense Hub (Required)",
+      "description": "Sense hub",
+      "image": "/stage-2/hub.png",
+      "step": "sensors",
+      "group": "Sensors",
+      "kind": "hardware",
+      "price": {
+        "currentCents": 0,
+        "originalCents": 2992,
+        "period": "once"
+      }
+    },
+    {
+      "id": "wyze-microsd-256gb",
+      "name": "Wyze MicroSD Card (256GB)",
+      "description": "256GB microSD card",
+      "image": "/stage-2/microsd.png",
+      "step": "protection",
+      "group": "Accessories",
+      "kind": "hardware",
+      "price": {
+        "currentCents": 2098,
+        "period": "once"
+      }
+    },
+    {
+      "id": "cam-unlimited",
+      "selectionMode": "optional-single",
+      "name": "Cam Unlimited",
+      "description": "Monitoring plan",
+      "image": "/stage-2/plan.png",
+      "step": "plan",
+      "group": "Plan",
+      "kind": "subscription",
+      "price": {
+        "currentCents": 999,
+        "originalCents": 1299,
+        "period": "month"
+      }
+    }
+  ],
+  "startingConfiguration": {
+    "lines": [
+      {
+        "productId": "wyze-cam-v4",
+        "quantity": 1,
+        "variantId": "white"
+      },
+      {
+        "productId": "wyze-cam-pan-v3",
+        "quantity": 2,
+        "variantId": "white"
+      },
+      {
+        "productId": "wyze-sense-motion-sensor",
+        "quantity": 2
+      },
+      {
+        "productId": "wyze-sense-hub",
+        "quantity": 1
+      },
+      {
+        "productId": "wyze-microsd-256gb",
+        "quantity": 2
+      },
+      {
+        "productId": "cam-unlimited",
+        "quantity": 1
+      }
+    ],
+    "activeVariants": {
+      "wyze-cam-v4": "white",
+      "wyze-cam-pan-v3": "white",
+      "wyze-cam-floodlight-v2": "white",
+      "wyze-battery-cam-pro": "white"
+    }
+  }
+}

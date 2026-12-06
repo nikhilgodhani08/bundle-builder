@@ -1,0 +1,77 @@
+{
+  "currency": "USD",
+  "catalog": [
+    {
+      "id": "demo-camera",
+      "name": "Demo camera",
+      "description": "Synthetic camera fixture",
+      "image": "/fixtures/demo-camera.png",
+      "step": "cameras",
+      "group": "Cameras",
+      "kind": "hardware",
+      "variants": [
+        {
+          "id": "white",
+          "label": "white",
+          "swatch": "/fixtures/white.png"
+        },
+        {
+          "id": "black",
+          "label": "black",
+          "swatch": "/fixtures/black.png"
+        }
+      ],
+      "price": {
+        "currentCents": 1000,
+        "originalCents": 1200,
+        "period": "once"
+      }
+    },
+    {
+      "id": "demo-sensor",
+      "name": "Demo sensor",
+      "description": "Synthetic sensor fixture",
+      "image": "/fixtures/demo-sensor.png",
+      "step": "sensors",
+      "group": "Sensors",
+      "kind": "hardware",
+      "price": {
+        "currentCents": 0,
+        "period": "once"
+      }
+    },
+    {
+      "id": "demo-plan",
+      "name": "Demo plan",
+      "description": "Synthetic plan fixture",
+      "image": "/fixtures/demo-plan.png",
+      "step": "plan",
+      "group": "Plan",
+      "kind": "subscription",
+      "price": {
+        "currentCents": 100,
+        "period": "month"
+      }
+    }
+  ],
+  "startingConfiguration": {
+    "lines": [
+      {
+        "productId": "demo-camera",
+        "variantId": "white",
+        "quantity": 1
+      },
+      {
+        "productId": "demo-sensor",
+        "quantity": 1
+      },
+      {
+        "productId": "demo-plan",
+        "quantity": 1
+      }
+    ],
+    "activeVariants": {
+      "demo-camera": "white"
+    }
+  }
+}

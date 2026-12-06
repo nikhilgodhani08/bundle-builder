@@ -1,0 +1,17 @@
+server {
+    listen ${PORT};
+    server_name localhost;
+    root /usr/share/nginx/html;
+
+    location ^~ /api/ {
+        proxy_pass ${API_PROXY_TARGET};
+    }
+
+    location ~ \.(?:css|js|svg|png|webp|jpe?g|ico|woff2?)$ {
+        try_files $uri =404;
+    }
+
+    location / {
+        try_files $uri $uri/ /index.html;
+    }
+}

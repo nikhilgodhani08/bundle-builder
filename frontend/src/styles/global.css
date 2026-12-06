@@ -1,0 +1,29 @@
+:root {
+  font-family: "Century Gothic", "Trebuchet MS", Arial, sans-serif;
+  color: var(--text);
+  --text: #0b0d10;
+  --panel: #edf4ff;
+  --accent: #4e2fd2;
+  --muted: #525963;
+  --line: #acb4c2;
+  --radius: 0.55rem;
+  --space: 0.75rem;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: white;
+}
+button {
+  font: inherit;
+}
+button:disabled {
+  cursor: default;
+  opacity: 1;
+}
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}

@@ -1,0 +1,103 @@
+{
+  "currency": "USD",
+  "catalog": [
+    {
+      "description": "Fixture",
+      "image": "/fixture.png",
+      "kind": "hardware",
+      "price": {
+        "currentCents": 100,
+        "period": "once"
+      },
+      "id": "camera",
+      "name": "Camera",
+      "step": "cameras",
+      "group": "Cameras",
+      "variants": [
+        {
+          "id": "white",
+          "label": "white",
+          "swatch": "/fixture.png"
+        },
+        {
+          "id": "black",
+          "label": "black",
+          "swatch": "/fixture.png"
+        },
+        {
+          "id": "grey",
+          "label": "grey",
+          "swatch": "/fixture.png"
+        }
+      ]
+    },
+    {
+      "description": "Fixture",
+      "image": "/fixture.png",
+      "kind": "hardware",
+      "price": {
+        "currentCents": 100,
+        "period": "once"
+      },
+      "id": "doorbell",
+      "name": "Doorbell",
+      "step": "cameras",
+      "group": "Cameras"
+    },
+    {
+      "description": "Fixture",
+      "image": "/fixture.png",
+      "kind": "hardware",
+      "price": {
+        "currentCents": 100,
+        "period": "once"
+      },
+      "id": "sensor",
+      "name": "Sensor",
+      "step": "sensors",
+      "group": "Sensors"
+    },
+    {
+      "description": "Fixture",
+      "image": "/fixture.png",
+      "kind": "hardware",
+      "price": {
+        "currentCents": 100,
+        "period": "once"
+      },
+      "id": "other",
+      "name": "Other",
+      "step": "cameras",
+      "group": "Cameras",
+      "variants": [
+        {
+          "id": "other-color",
+          "label": "Other",
+          "swatch": "/fixture.png"
+        }
+      ]
+    }
+  ],
+  "startingConfiguration": {
+    "lines": [
+      {
+        "productId": "camera",
+        "variantId": "white",
+        "quantity": 2
+      },
+      {
+        "productId": "camera",
+        "variantId": "black",
+        "quantity": 1
+      },
+      {
+        "productId": "sensor",
+        "quantity": 2
+      }
+    ],
+    "activeVariants": {
+      "camera": "white",
+      "other": "other-color"
+    }
+  }
+}
